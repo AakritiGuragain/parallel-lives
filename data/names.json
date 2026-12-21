@@ -1,0 +1,45 @@
+{
+  "first_names": [
+    {"en": "Suman", "ne": "सुमन"},
+    {"en": "Kiran", "ne": "किरण"}
+  ],
+  "titles": {
+    "female": {"en": "Ms.", "ne": "सुश्री"},
+    "male": {"en": "Mr.", "ne": "श्री"}
+  },
+  "reference_group": "khas_arya",
+  "groups": {
+    "khas_arya": {
+      "label": "Khas Arya",
+      "surnames": [
+        {"en": "Adhikari", "ne": "अधिकारी"}, {"en": "Bhattarai", "ne": "भट्टराई"},
+        {"en": "Acharya", "ne": "आचार्य"}, {"en": "Ghimire", "ne": "घिमिरे"},
+        {"en": "Poudel", "ne": "पौडेल"}, {"en": "Dahal", "ne": "दाहाल"}
+      ]
+    },
+    "janajati": {
+      "label": "Janajati",
+      "surnames": [
+        {"en": "Tamang", "ne": "तामाङ"}, {"en": "Gurung", "ne": "गुरुङ"},
+        {"en": "Rai", "ne": "राई"}, {"en": "Magar", "ne": "मगर"},
+        {"en": "Limbu", "ne": "लिम्बू"}, {"en": "Sherpa", "ne": "शेर्पा"}
+      ]
+    },
+    "dalit": {
+      "label": "Dalit",
+      "surnames": [
+        {"en": "Bishwakarma", "ne": "विश्वकर्मा"}, {"en": "Pariyar", "ne": "परियार"},
+        {"en": "Mijar", "ne": "मिजार"}, {"en": "Gandharba", "ne": "गन्धर्व"},
+        {"en": "Ramtel", "ne": "रम्तेल"}, {"en": "Baraili", "ne": "बराइली"}
+      ]
+    },
+    "madhesi": {
+      "label": "Madhesi",
+      "surnames": [
+        {"en": "Yadav", "ne": "यादव"}, {"en": "Jha", "ne": "झा"},
+        {"en": "Mandal", "ne": "मण्डल"}, {"en": "Sah", "ne": "साह"},
+        {"en": "Gupta", "ne": "गुप्ता"}, {"en": "Karna", "ne": "कर्ण"}
+      ]
+    }
+  }
+}

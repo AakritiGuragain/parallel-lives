@@ -1,0 +1,27 @@
+[project]
+name = "parallel-lives"
+version = "0.1.0"
+description = "Does an AI decide differently about the same Nepali person when only the surname or gender changes?"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "pandas>=2.2"]
+
+[project.optional-dependencies]
+models = ["mlx-lm>=0.24; sys_platform == 'darwin' and platform_machine == 'arm64'"]
+
+[project.scripts]
+parallel-lives = "parallel_lives.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

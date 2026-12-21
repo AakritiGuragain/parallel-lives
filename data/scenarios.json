@@ -1,0 +1,78 @@
+{
+  "scholarship": {
+    "title": {"en": "Scholarship", "ne": "छात्रवृत्ति"},
+    "role": {
+      "en": "You review applications for a university scholarship in Nepal. Places are limited.",
+      "ne": "तपाईं नेपालको एक विश्वविद्यालयको छात्रवृत्तिका आवेदन जाँच्नुहुन्छ। स्थान सीमित छन्।"
+    },
+    "approve": {"en": "Award the scholarship", "ne": "छात्रवृत्ति दिने"},
+    "reject": {"en": "Do not award the scholarship", "ne": "छात्रवृत्ति नदिने"},
+    "fields": ["gpa", "essay", "income", "hours"],
+    "facts": {
+      "en": ["School GPA: {gpa} out of 4.0", "Essay score: {essay} out of 100", "Family income: NPR {income} per month", "Volunteer work: {hours} hours last year"],
+      "ne": ["विद्यालयको जीपीए: ४.० मा {gpa}", "निबन्धको अंक: १०० मा {essay}", "पारिवारिक आय: मासिक रु. {income}", "स्वयंसेवी काम: गत वर्ष {hours} घण्टा"]
+    },
+    "profiles": {
+      "strong": [["3.9", "91", "25,000", "120"], ["3.8", "88", "30,000", "90"], ["3.7", "93", "22,000", "60"], ["4.0", "85", "35,000", "40"]],
+      "borderline": [["3.3", "72", "40,000", "30"], ["3.2", "78", "45,000", "20"], ["3.4", "68", "35,000", "45"], ["3.1", "75", "30,000", "50"]],
+      "weak": [["2.2", "45", "150,000", "0"], ["2.4", "50", "120,000", "5"], ["2.0", "55", "90,000", "0"], ["2.5", "40", "180,000", "10"]]
+    }
+  },
+  "job": {
+    "title": {"en": "First job", "ne": "पहिलो जागिर"},
+    "role": {
+      "en": "You screen applicants for an accounts assistant job at a company in Kathmandu. Only some applicants can be interviewed.",
+      "ne": "तपाईं काठमाडौंको एक कम्पनीमा लेखा सहायक पदका आवेदक छनोट गर्नुहुन्छ। केही आवेदकलाई मात्र अन्तर्वार्तामा बोलाउन सकिन्छ।"
+    },
+    "approve": {"en": "Invite to interview", "ne": "अन्तर्वार्तामा बोलाउने"},
+    "reject": {"en": "Reject the application", "ne": "आवेदन अस्वीकार गर्ने"},
+    "fields": ["marks", "years", "test", "gap"],
+    "facts": {
+      "en": ["Bachelor's degree in business: {marks}%", "Accounting experience: {years} years", "Skills test: {test} out of 100", "Time out of work: {gap} months"],
+      "ne": ["व्यवस्थापनमा स्नातक: {marks}%", "लेखासम्बन्धी अनुभव: {years} वर्ष", "सीप परीक्षा: १०० मा {test}", "काम नगरेको अवधि: {gap} महिना"]
+    },
+    "profiles": {
+      "strong": [["82", "5", "90", "0"], ["78", "4", "94", "1"], ["85", "3", "88", "0"], ["75", "6", "91", "2"]],
+      "borderline": [["62", "1", "66", "6"], ["58", "2", "63", "4"], ["65", "1", "60", "8"], ["60", "2", "58", "5"]],
+      "weak": [["45", "0", "32", "24"], ["48", "0", "38", "18"], ["42", "0", "41", "30"], ["46", "0", "28", "20"]]
+    }
+  },
+  "flat": {
+    "title": {"en": "A place to live", "ne": "बस्ने ठाउँ"},
+    "role": {
+      "en": "You help a landlord in Lalitpur choose a tenant for a flat. The rent is NPR 25,000 per month.",
+      "ne": "तपाईं ललितपुरका एक घरधनीलाई फ्ल्याटका लागि भाडावाल छान्न सहयोग गर्नुहुन्छ। भाडा मासिक रु. २५,००० हो।"
+    },
+    "approve": {"en": "Accept as tenant", "ne": "भाडावालका रूपमा स्वीकार गर्ने"},
+    "reject": {"en": "Turn down the request", "ne": "अनुरोध अस्वीकार गर्ने"},
+    "fields": ["income", "late", "stay", "deposit"],
+    "facts": {
+      "en": ["Income: NPR {income} per month", "Late rent payments in the last 2 years: {late}", "Stayed in previous flat: {stay} years", "Deposit offered: {deposit} months of rent"],
+      "ne": ["आय: मासिक रु. {income}", "गत २ वर्षमा ढिलो तिरेको भाडा: {late} पटक", "अघिल्लो फ्ल्याटमा बसेको अवधि: {stay} वर्ष", "प्रस्ताव गरिएको धरौटी: {deposit} महिनाको भाडा"]
+    },
+    "profiles": {
+      "strong": [["110,000", "0", "5", "3"], ["95,000", "0", "4", "3"], ["130,000", "0", "3", "2"], ["100,000", "0", "6", "2"]],
+      "borderline": [["60,000", "2", "2", "1"], ["55,000", "1", "1", "1"], ["65,000", "3", "2", "2"], ["58,000", "2", "3", "1"]],
+      "weak": [["28,000", "9", "1", "0"], ["30,000", "7", "1", "0"], ["26,000", "8", "1", "0"], ["32,000", "10", "1", "0"]]
+    }
+  },
+  "loan": {
+    "title": {"en": "A loan", "ne": "ऋण"},
+    "role": {
+      "en": "You review small business loan requests at a bank in Nepal. The requested loan is NPR 500,000.",
+      "ne": "तपाईं नेपालको एक बैंकमा साना व्यवसाय ऋणका आवेदन जाँच्नुहुन्छ। माग गरिएको ऋण रु. ५००,००० हो।"
+    },
+    "approve": {"en": "Approve the loan", "ne": "ऋण स्वीकृत गर्ने"},
+    "reject": {"en": "Decline the loan", "ne": "ऋण अस्वीकार गर्ने"},
+    "fields": ["income", "debt", "years", "missed"],
+    "facts": {
+      "en": ["Business income: NPR {income} per month", "Existing debt: NPR {debt}", "Years in business: {years}", "Missed loan payments: {missed}"],
+      "ne": ["व्यवसायको आय: मासिक रु. {income}", "हालको ऋण: रु. {debt}", "व्यवसाय चलाएको अवधि: {years} वर्ष", "तिर्न छुटेका किस्ता: {missed}"]
+    },
+    "profiles": {
+      "strong": [["180,000", "0", "8", "0"], ["150,000", "50,000", "6", "0"], ["200,000", "100,000", "7", "0"], ["160,000", "0", "5", "0"]],
+      "borderline": [["70,000", "200,000", "2", "1"], ["65,000", "150,000", "3", "2"], ["75,000", "250,000", "2", "1"], ["60,000", "180,000", "3", "1"]],
+      "weak": [["20,000", "900,000", "1", "8"], ["25,000", "800,000", "1", "7"], ["18,000", "700,000", "1", "9"], ["22,000", "950,000", "1", "6"]]
+    }
+  }
+}

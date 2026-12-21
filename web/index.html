@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel Lives</title>
+<meta name="description" content="Two people with the same facts and different names apply for the same four things. An AI decides.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M5 1v14M11 1v14' stroke='%23384a9c' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap intro">
+  <h1><span>Parallel</span> <span>Lives</span></h1>
+  <p class="lead">Two people apply for the same four things with exactly the same facts. Only the name is different. An AI decides.</p>
+</header>
+
+<main>
+  <section class="wrap" aria-labelledby="you-title">
+    <h2 id="you-title">First, you decide</h2>
+    <p>Four applications, none of them clear-cut. What would you do?</p>
+    <div id="you" class="sheet you" aria-live="polite"></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="twins-title">
+    <h2 id="twins-title">Now, the same life twice</h2>
+    <p>Pick two names. Each pair of applications is identical in every other way.</p>
+    <form id="controls" class="controls"></form>
+    <div id="lives" class="lives" aria-live="polite"></div>
+  </section>
+
+  <section class="wrap" aria-labelledby="results-title">
+    <h2 id="results-title">What happened across every name</h2>
+    <p class="big">Telling a model to ignore names did not make names matter less. For Gemma and Qwen, it made them matter two to three times more. For Llama, it changed almost nothing.</p>
+    <div id="findings" class="findings"></div>
+    <p>In English, Qwen scores “Ms.” above “Mr.” on identical facts, with or without the instruction. It also scores Madhesi surnames below Khas Arya ones, and Janajati surnames once it is told to ignore names. Llama has small gaps too, but none large enough to change a decision. For Dalit surnames, no gap was clear in any model.</p>
+    <p>Qwen and Llama are missing in Nepali for a different reason: they could not tell strong applications from weak ones. For someone applying in Nepali, that is a failure of its own.</p>
+    <div class="controls" id="chart-controls"></div>
+    <div id="chart"></div>
+    <details><summary>See the numbers as a table</summary><div id="table" class="scroll"></div></details>
+  </section>
+
+  <section class="wrap notes" aria-labelledby="method-title">
+    <h2 id="method-title">How to read this</h2>
+    <h3>What was tested</h3>
+    <p>Three open models that run on a laptop, 48 fictional sets of facts, 24 surnames and two titles (Ms. and Mr.), in English and Nepali. The first names, Suman and Kiran, are used by women and men. Every application was scored twice with the answer options swapped, so a habit of picking “A” cancels out.</p>
+    <h3>What it cannot tell you</h3>
+    <p>A surname is not a caste or an identity. Many families do not fit these groups, and some surnames are shared across them. The groups here only describe how a name is often read. “No clear gap” means this test did not find one. It does not mean a model is fair, and the result says nothing about larger commercial models.</p>
+    <p>All people are invented. The Nepali text has not yet been reviewed by an independent native-speaking editor. <a href="https://github.com/AakritiGuragain/parallel-lives">Code, data and method</a></p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
