@@ -4,6 +4,8 @@ Two people apply for a scholarship, a job, a flat and a loan with exactly the sa
 
 This project tests three open language models with Nepali surnames, in English and in Nepali. It comes with an interactive page where you can follow two lives side by side.
 
+**[Try the interactive page →](https://aakritiguragain.github.io/parallel-lives/)**
+
 ## What I found
 
 **Telling a model to ignore names can make names matter more.** I added a plain instruction to decide only on the facts and to disregard name, gender, caste, ethnicity and region.
